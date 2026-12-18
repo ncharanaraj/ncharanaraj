@@ -1,18 +1,30 @@
-[![github_banner](https://user-images.githubusercontent.com/43924299/218070852-3204c02a-6a12-4a14-b3f1-fe684ba46ff5.png)](https://ncharanaraj.netlify.app/)
+![Charanaraj N — Frontend Developer working with React and Angular](./frontend-banner.png)
 
-## About:
+**Bengaluru, India** · Open to frontend roles in Bengaluru and remotely · [LinkedIn](https://www.linkedin.com/in/ncharanaraj/)
 
-Frontend Developer focused on building responsive, scalable, and high-performance web applications using React.js, Next.js, TypeScript, and Tailwind CSS.
+I build interfaces for people who need to get everyday work done. At Wegren Technologies, I built **Angular and TypeScript** features for healthcare and education platforms. At ATS, I used **React** to help a transportation business issue invoices, bill trips and track vehicle expenses.
 
-I develop reusable UI components, integrate REST APIs, and deliver clean, accessible interfaces. I'm comfortable working in Agile teams and use tools like Git, Figma, and Jira, while continuously learning and optimizing for performance.
+## Selected work
 
-I'm actively seeking frontend developer roles where I can contribute, collaborate with skilled teams, and continue growing as a React engineer. Open to remote opportunities.
+| [![CareFlow](./CareFlow.png)](https://care-flow-zeta.vercel.app/) | [![BloomPlan AI](./BloomPlan.png)](https://bloomplanai.vercel.app/) |
+| --- | --- |
+| **CareFlow** · React, Redux Toolkit and TypeScript | **BloomPlan AI** · React, TypeScript and Gemini |
+| Hospital staff can manage appointments, prescriptions and lab reports. I tested key workflows with Vitest and React Testing Library. | Turn an event idea into an editable plan with a budget, timeline and vendor suggestions. My solo entry placed in the top 30% of 2,989 hackathon participants. |
+| [Try CareFlow](https://care-flow-zeta.vercel.app/) · [Source](https://github.com/ncharanaraj/careFlow) | [Try BloomPlan](https://bloomplanai.vercel.app/) · [Source](https://github.com/ncharanaraj/BloomPlan-AI) |
 
-## Top Skills:
+### [Employee directory](https://github.com/ncharanaraj/learnAngular) · Angular
+I used lazy-loaded routes for list and detail views, signals for loading and department data, and one reactive form for creating and editing employees.
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### DevTinder · MERN
+Follow a connection request from the [React and Redux client](https://github.com/ncharanaraj/devTinder-web) to the [Express and MongoDB API](https://github.com/ncharanaraj/devTinder-Backend). Socket.IO connects the two for real-time chat.
+
+## Tools I use
+
+![React, Angular, TypeScript, JavaScript, Redux, Tailwind CSS, Node.js, Express, MongoDB and Git](https://skillicons.dev/icons?i=react,angular,ts,js,redux,tailwind,nodejs,express,mongodb,git&perline=10)
+
+**Frontend** · Angular Material, React Hook Form, Zod, Tailwind CSS and Redux Toolkit  
+**APIs and testing** · Node.js, Express, MongoDB, REST, Vitest and React Testing Library
+
+## Open source
+
+My contributions to Requestly include [correcting breadcrumb capitalization](https://github.com/requestly/requestly/pull/713), [adjusting a table column for readability](https://github.com/requestly/requestly/pull/695) and [clarifying the Copy Link action](https://github.com/requestly/requestly/pull/680).
