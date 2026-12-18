@@ -6,11 +6,11 @@ I build interfaces for people who need to get everyday work done. At Wegren Tech
 
 ## Selected work
 
-| [![CareFlow](./CareFlow.png)](https://care-flow-zeta.vercel.app/) | [![BloomPlan AI](./BloomPlan.png)](https://bloomplanai.vercel.app/) |
-| --- | --- |
-| **CareFlow** · React, Redux Toolkit and TypeScript | **BloomPlan AI** · React, TypeScript and Gemini |
-| Hospital staff can manage appointments, prescriptions and lab reports. I tested key workflows with Vitest and React Testing Library. | Turn an event idea into an editable plan with a budget, timeline and vendor suggestions. My solo entry placed in the top 30% of 2,989 hackathon participants. |
-| [Try CareFlow](https://care-flow-zeta.vercel.app/) · [Source](https://github.com/ncharanaraj/careFlow) | [Try BloomPlan](https://bloomplanai.vercel.app/) · [Source](https://github.com/ncharanaraj/BloomPlan-AI) |
+| [![CareFlow](./CareFlow.png)](https://care-flow-zeta.vercel.app/) | [![BloomPlan AI](./BloomPlan.png)](https://bloomplanai.vercel.app/) | [![DevTinder](./DevTinder.png)](https://devtinder.website/) |
+| --- | --- | --- |
+| **CareFlow** · React, Redux Toolkit and TypeScript | **BloomPlan AI** · React, TypeScript and Gemini | **DevTinder** · MERN and Socket.IO |
+| Hospital staff can manage appointments, prescriptions and lab reports. I tested key workflows with Vitest and React Testing Library. | Turn an event idea into an editable plan with a budget, timeline and vendor suggestions. My solo entry placed in the top 30% of 2,989 hackathon participants. | Browse developer profiles, send connection requests and chat in real time. Sign in to try it. |
+| [Try CareFlow](https://care-flow-zeta.vercel.app/) · [Source](https://github.com/ncharanaraj/careFlow) | [Try BloomPlan](https://bloomplanai.vercel.app/) · [Source](https://github.com/ncharanaraj/BloomPlan-AI) | [Live demo](https://devtinder.website/) · [Client](https://github.com/ncharanaraj/devTinder-web) · [API](https://github.com/ncharanaraj/devTinder-Backend) |
 
 ### [Employee directory](https://github.com/ncharanaraj/learnAngular) · Angular
 I used lazy-loaded routes for list and detail views, signals for loading and department data, and one reactive form for creating and editing employees.
